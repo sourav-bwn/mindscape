@@ -1,4 +1,17 @@
+import { Unbounded, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+
+const unbounded = Unbounded({
+  subsets: ["latin"],
+  variable: "--font-heading",
+  display: "swap",
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-body",
+  display: "swap",
+});
 
 export const metadata = {
   title: "MINDSCAPE - The Neural Learning Universe",
@@ -25,7 +38,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body className="min-h-screen bg-black text-white antialiased">
+      <body className={`min-h-screen bg-black text-white antialiased ${unbounded.variable} ${spaceGrotesk.variable}`}>
         {children}
       </body>
     </html>

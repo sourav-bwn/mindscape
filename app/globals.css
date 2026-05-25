@@ -11,12 +11,19 @@
   --color-surface: #0a0a0a;
   --color-border: #1f1f1f;
   --color-muted: #a3a3a3;
+  --font-heading: "Unbounded", sans-serif;
+  --font-body: "Space Grotesk", sans-serif;
 }
 
 @layer base {
   body {
+    font-family: var(--font-body);
     background: #000;
     color: #fff;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
   }
 
   ::selection {
